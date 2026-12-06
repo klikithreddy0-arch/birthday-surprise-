@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Personal media assets (keep local; never publish accidentally)
+reference/
+public/images/*.jpg
+public/images/*.jpeg
+public/images/*.png
+public/images/*.webp
+public/images/*.avif
+public/music/*.mp3
+public/music/*.wav
+public/music/*.ogg
+public/music/*.m4a
+music/
+
+# Verification artifacts
+review/
+playwright-report/
+test-results/
+
+.vercel
+.env*
